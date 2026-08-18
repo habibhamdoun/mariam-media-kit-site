@@ -214,7 +214,6 @@ button {
   width: 100%;
   height: auto;
   aspect-ratio: 3 / 4;
-  object-fit: cover;
   object-position: center;
 }
 
@@ -662,7 +661,31 @@ button {
   color: #b43a32;
   font-weight: 700;
 }
+.package-contact-price {
+  position: absolute;
+  right: 28px;
+  bottom: 28px;
+}
 
+.package-contact-price a {
+  display: inline-block;
+  color: var(--red);
+  font-family: 'Caveat', cursive;
+  font-size: 28px;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 5px;
+  transform: rotate(-2deg);
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.package-contact-price a:hover {
+  transform: rotate(0deg) translateY(-2px);
+  opacity: 0.75;
+}
 .package-price-row {
   position: absolute;
   right: 28px;

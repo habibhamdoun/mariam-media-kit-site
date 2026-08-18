@@ -143,7 +143,7 @@ export const packageData = [
   {
     number: 1,
     nameKey: 'packages.reelOnly',
-    price: '1500€',
+    // price: '1500€',
 
     features: [
       {
@@ -155,7 +155,7 @@ export const packageData = [
   {
     number: 2,
     nameKey: 'packages.essential',
-    price: '1900€',
+    // price: '1900€',
 
     features: [
       {
@@ -170,7 +170,7 @@ export const packageData = [
   {
     number: 3,
     nameKey: 'packages.multiPlatform',
-    price: '2500€',
+    // price: '2500€',
 
     features: [
       {
@@ -188,7 +188,7 @@ export const packageData = [
   {
     number: 4,
     nameKey: '360°',
-    price: '3700€',
+    // price: '3700€',
 
     features: [
       {
@@ -213,7 +213,7 @@ export const packageData = [
   {
     number: 5,
     nameKey: 'packages.fullCampaign',
-    price: '5000€',
+    // price: '5000€',
 
     features: [
       {

@@ -34,6 +34,7 @@
   },
   "packages": {
     "title": "Packages",
+    "contactForPrice": "Contact me for pricing",
     "reelOnly": "REEL ONLY",
     "essential": "ESSENTIAL",
     "multiPlatform": "MULTI-PLATFORM",
