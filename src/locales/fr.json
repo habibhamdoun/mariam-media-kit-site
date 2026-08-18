@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "about": "À PROPOS",
+    "numbers": "CHIFFRES",
+    "services": "SERVICES",
+    "packages": "PACKAGES",
+    "contact": "CONTACT"
+  },
+  "language": {
+    "fr": "FR",
+    "en": "EN",
+    "switchToFrench": "Passer en français",
+    "switchToEnglish": "Passer en anglais"
+  },
+  "about": {
+    "handwritten": "This is me :)",
+    "title": "Hello, c’est Mariam!",
+    "paragraph1": "Créatrice de contenu libanaise basée en France, spécialisée dans les sketches humoristiques en arabe autour de situations du quotidien, de la famille et des amitiés. Je partage également mon quotidien à l’étranger à travers du contenu lifestyle et des vlogs.",
+    "paragraph2": "Grâce à mon Master en Communication Publicitaire et Storytelling, je combine créativité, humour et storytelling pour créer des contenus authentiques et engageants.",
+    "noteTitle": "Le style de contenu est adaptable :",
+    "noteText": "Le « Storytelling avec mise en scène de personnages » indiqué dans les packages peut être remplacé par l’un des styles présentés ci-dessus, selon vos besoins et votre campagne."
+  },
+  "services": {
+    "title": "Content Style",
+    "humour": "Humour & sketches",
+    "storytelling": "Storytelling",
+    "lifestyle": "Lifestyle & vlogs",
+    "abroad": "Vie à l’étranger"
+  },
+  "analytics": {
+    "title": "Platforms & Analytics",
+    "openProfile": "Ouvrir le profil {{platform}} dans un nouvel onglet",
+    "snapshotAlt": "Capture des statistiques {{platform}} extraite du media kit"
+  },
+  "packages": {
+    "title": "Packages",
+    "reelOnly": "REEL ONLY",
+    "essential": "ESSENTIAL",
+    "multiPlatform": "MULTI-PLATFORM",
+    "fullCampaign": "CAMPAGNE COMPLÈTE",
+    "feature": {
+      "oneReelWithExtraStorytelling": "1 Reel storytelling + mise en scène de personnages et Storytelling",
+      "oneReel": "1 Reel storytelling + mise en scène de personnages",
+      "twoReels": "2 Reels storytelling + mise en scène de personnages",
+      "threeStories": "3 Stories réparties dans le temps",
+      "sixStories": "6 Stories réparties dans le temps",
+      "tiktokOrYoutube": "Publication sur TikTok ou YouTube",
+      "tiktok": "Publication sur TikTok",
+      "youtube": "Publication sur YouTube",
+      "paidRights": "Droits d’utilisation publicitaire pendant 365 jours"
+    },
+    "paidNoteTitle": "Pour les 3 premiers packages :",
+    "paidNote": "Droits d’utilisation publicitaire (Paid Media) +1 000 € / 365 jours."
+  },
+  "contact": {
+    "title": "Créons ensemble !",
+    "emailLabel": "Envoyer un email à Mariam Hamdoun",
+    "phoneLabel": "Appeler Mariam Hamdoun"
+  }
+}

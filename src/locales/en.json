@@ -1,0 +1,60 @@
+{
+  "nav": {
+    "about": "ABOUT",
+    "numbers": "NUMBERS",
+    "services": "SERVICES",
+    "packages": "PACKAGES",
+    "contact": "CONTACT"
+  },
+  "language": {
+    "fr": "FR",
+    "en": "EN",
+    "switchToFrench": "Switch to French",
+    "switchToEnglish": "Switch to English"
+  },
+  "about": {
+    "handwritten": "This is me :)",
+    "title": "Hello, I’m Mariam!",
+    "paragraph1": "Lebanese content creator based in France, specializing in humorous Arabic sketches about everyday situations, family and friendships. I also share my life abroad through lifestyle content and vlogs.",
+    "paragraph2": "With a Master’s degree in Advertising Communication and Storytelling, I combine creativity, humor and storytelling to create authentic and engaging content.",
+    "noteTitle": "The content style is adaptable:",
+    "noteText": "The “Storytelling with character staging” included in the packages can be replaced by any of the content styles shown here, depending on your needs and campaign."
+  },
+  "services": {
+    "title": "Content Style",
+    "humour": "Humor & sketches",
+    "storytelling": "Storytelling",
+    "lifestyle": "Lifestyle & vlogs",
+    "abroad": "Life abroad"
+  },
+  "analytics": {
+    "title": "Platforms & Analytics",
+    "openProfile": "Open the {{platform}} profile in a new tab",
+    "snapshotAlt": "{{platform}} analytics snapshot extracted from the media kit"
+  },
+  "packages": {
+    "title": "Packages",
+    "reelOnly": "REEL ONLY",
+    "essential": "ESSENTIAL",
+    "multiPlatform": "MULTI-PLATFORM",
+    "fullCampaign": "FULL CAMPAIGN",
+    "feature": {
+      "oneReelWithExtraStorytelling": "1 storytelling Reel + character staging and storytelling",
+      "oneReel": "1 storytelling Reel + character staging",
+      "twoReels": "2 storytelling Reels + character staging",
+      "threeStories": "3 Stories spread over time",
+      "sixStories": "6 Stories spread over time",
+      "tiktokOrYoutube": "Published on TikTok or YouTube",
+      "tiktok": "Published on TikTok",
+      "youtube": "Published on YouTube",
+      "paidRights": "365 days of advertising usage rights"
+    },
+    "paidNoteTitle": "For the first 3 packages:",
+    "paidNote": "Advertising usage rights (Paid Media) +€1,000 / 365 days."
+  },
+  "contact": {
+    "title": "Let’s create together!",
+    "emailLabel": "Email Mariam Hamdoun",
+    "phoneLabel": "Call Mariam Hamdoun"
+  }
+}
