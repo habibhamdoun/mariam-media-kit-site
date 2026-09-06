@@ -1,12 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { LanguageToggle } from './components/LanguageToggle';
-import { PackageCard } from './components/PackageCard';
 import { SideTabs } from './components/SideTabs';
 import {
   analyticsMetrics,
   mediaAssets,
-  packageData,
   platformSnapshots,
   socials,
 } from './data/mediaKit';
@@ -392,24 +390,19 @@ function App() {
         >
           <h2 className='display-title'>{t('packages.title')}</h2>
 
-          <div className='packages-grid'>
-            <PackageCard item={packageData[0]} />
-            <PackageCard item={packageData[1]} />
-            <PackageCard item={packageData[2]} />
+          <div className='packages-cta'>
+            <p className='packages-cta-text'>{t('packages.ctaText')}</p>
 
-            <aside className='paid-note'>
-              <strong>{t('packages.paidNoteTitle')}</strong>
-              <p>{t('packages.paidNote')}</p>
-            </aside>
+            <a
+              className='packages-cta-button'
+              href='mailto:Mariam.hamdoun@outlook.com'
+              target='_blank'
+              rel='noreferrer'
+            >
+              {t('packages.ctaButton')}
+            </a>
 
-            <PackageCard
-              item={packageData[3]}
-              extraClassName='package-card--wide-mobile'
-            />
-            <PackageCard
-              item={packageData[4]}
-              extraClassName='package-card--wide-mobile'
-            />
+            <p className='packages-cta-email'>Mariam.hamdoun@outlook.com</p>
           </div>
         </section>
 

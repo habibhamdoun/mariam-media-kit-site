@@ -75,13 +75,9 @@ Replace either file while keeping the same filename to update it without touchin
 - `public/assets/about-photo.png`
 - `public/assets/contact-photo.png`
 
-## Updating packages
+## Packages section
 
-Package structure and prices are centralized in:
-
-`src/data/mediaKit.ts` → `packageData`
-
-Translated descriptions live in the locale JSON files.
+The packages section is now a single call-to-action button that opens a pre-filled email to Mariam. Its copy lives in the `packages` key of the locale JSON files (`ctaText`, `ctaButton`), and the mail address is set directly on the button's `mailto:` link in `src/App.tsx`.
 
 ## Links
 

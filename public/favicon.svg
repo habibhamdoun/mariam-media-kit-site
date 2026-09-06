@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="33" r="29" fill="#f7f5ed" stroke="#d9d3bf" stroke-width="2" />
+  <text
+    x="31"
+    y="46"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-style="italic"
+    font-weight="700"
+    font-size="40"
+    fill="#d70d08"
+  >M</text>
+  <text
+    x="49"
+    y="19"
+    font-size="16"
+    fill="#b99800"
+    transform="rotate(12 49 19)"
+  >★</text>
+</svg>

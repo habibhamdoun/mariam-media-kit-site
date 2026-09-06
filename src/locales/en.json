@@ -34,24 +34,8 @@
   },
   "packages": {
     "title": "Packages",
-    "contactForPrice": "Contact me for pricing",
-    "reelOnly": "REEL ONLY",
-    "essential": "ESSENTIAL",
-    "multiPlatform": "MULTI-PLATFORM",
-    "fullCampaign": "FULL CAMPAIGN",
-    "feature": {
-      "oneReelWithExtraStorytelling": "1 storytelling Reel + character staging and storytelling",
-      "oneReel": "1 storytelling Reel + character staging",
-      "twoReels": "2 storytelling Reels + character staging",
-      "threeStories": "3 Stories spread over time",
-      "sixStories": "6 Stories spread over time",
-      "tiktokOrYoutube": "Published on TikTok or YouTube",
-      "tiktok": "Published on TikTok",
-      "youtube": "Published on YouTube",
-      "paidRights": "365 days of advertising usage rights"
-    },
-    "paidNoteTitle": "For the first 3 packages:",
-    "paidNote": "Advertising usage rights (Paid Media) +€1,000 / 365 days."
+    "ctaText": "Every collaboration is custom-built around your goals, reach out and let's design the right package together.",
+    "ctaButton": "Contact me for pricing"
   },
   "contact": {
     "title": "Let’s create together!",
